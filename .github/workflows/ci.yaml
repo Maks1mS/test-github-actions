@@ -1,0 +1,13 @@
+name: After CI
+
+on:
+  workflow_run:
+
+jobs:
+  follow-up:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          cat <<'EOF'
+          ${{ toJSON(github) }}
+          EOF
