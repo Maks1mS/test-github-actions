@@ -2,8 +2,7 @@ name: After CI
 
 on:
   workflow_run:
-    workflows:
-      - **
+    workflows: ["*"]
 
 jobs:
   follow-up:
